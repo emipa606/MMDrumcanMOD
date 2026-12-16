@@ -103,7 +103,7 @@
   </JobDef>
   <JoyKindDef>
     <defName>JoyKind_BathingAtDrumBath</defName>
-    <label>お風呂</label>
+    <label>Bath</label>
   </JoyKindDef>
   <!-- ========================================================= -->
   <!--入浴バフ。label名や効果、適用時間は自由に変えて下さい-->
